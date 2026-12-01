@@ -1,3 +1,35 @@
 /**
 * Lightbox
 */
+img[data-full-img] {
+  cursor: pointer;
+}
+
+#lightbox {
+  border: 3px solid black ;
+  border-radius: 16px;
+  overflow: hidden;
+}
+#Lightbox [open]  {
+  animation: zoom 600ms;
+}
+
+@keyframes zoom {
+  from{
+    transform: scale(0.1);
+  }
+}
+
+@keyframes fade {
+ from {
+  opacity: 0;
+ }
+}
+dialog#lightbox::backdrop {
+  background-color: rgba(255, 165, 0, 0.5);
+  animation: fade 600ms;
+}
+
+#lightbox img {
+border-radius: 16px;
+}
